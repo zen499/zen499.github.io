@@ -19,7 +19,7 @@
 #outline9 .sub9 a.active9:before{content:"";position:absolute;left:-9px;top:1px;bottom:1px;width:2px;background:var(--orange)}
 #outline9 .more9{display:grid;grid-template-columns:1fr 1fr;gap:2px 0;padding-top:10px;border-top:1px solid var(--line)}
 #outline9 .more9 a{font-size:12px;padding:4px 3px;text-align:center}
-#hide9,#shade9{display:none}
+.homepage #menu{display:none}
 .homepage .intro .themes9{display:flex;flex-wrap:wrap;gap:4px 0;max-width:none;line-height:1.48;align-items:baseline;font-size:clamp(17px,1.38vw,22px)}
 .themes9 a{display:inline-flex;align-items:center;white-space:nowrap}
 .themes9 a:hover{color:#b63d0d}
@@ -47,16 +47,34 @@ html[lang="en"] #outline9 .sub9 a{font-size:12.5px}
  #outline9 .outline-cap{margin-bottom:9px}
  #outline9 .more9{padding-top:5px}
 }
-@media(max-width:1100px){
- .homepage #outline9{display:none;width:min(313px,86vw);padding:17px 19px 36px;top:0;z-index:17;left:0;max-height:100dvh}
- .homepage.toc-open9 #outline9{display:block}
- .homepage.toc-open9 #shade9:not([hidden]){display:block;position:fixed;inset:0;background:#10202966;z-index:16;cursor:pointer}
- .homepage.toc-open9{overflow:hidden}
- .homepage #hide9{display:block;font:26px/1 Arial;width:36px;height:36px}
- #outline9 .outline-cap span{margin-right:auto}
- #outline9 .sub9 a,#outline9 .more9 a{padding:8px 12px}
- #outline9 .main9{font-size:16px}
+/* The profile lead and body use the CV's headline / body hierarchy. */
+.homepage .profile-intro{margin:20px 0 18px;padding:2px 0 3px clamp(12px,1.3vw,20px);border-left:2px solid var(--orange);max-width:39rem}
+.homepage .hero .profile-lead{margin:0 0 11px;color:var(--ink);font-size:clamp(19px,1.65vw,26px);font-weight:700;line-height:1.43;text-wrap:balance}
+.homepage .hero .profile-copy p{margin:0;color:var(--muted);font-size:clamp(14px,1.24vw,16px);line-height:1.75;max-width:100%;overflow-wrap:anywhere;text-wrap:pretty}
+.homepage .hero .profile-copy p+p{margin-top:9px}
+@media(min-width:791px) and (max-width:1100px){
+ .homepage{--rail:172px}
+ .homepage #outline9{top:72px;padding-inline:10px 8px}
+ .homepage>main,.homepage>footer.wrap{margin-left:var(--rail);margin-right:0;width:auto}
+ .homepage main .wrap{width:92%}
+ .homepage>footer.wrap{padding-inline:4%}
+ .homepage .hero{grid-template-columns:1fr;gap:18px}
+ .homepage .hero .machine{width:min(100%,510px);margin-inline:auto}
+}
+@media(min-width:980px) and (max-width:1100px){
+ .homepage .hero{grid-template-columns:minmax(0,55fr) minmax(0,42fr);gap:3%;align-items:center}
+}
+@media(max-width:790px){
  .homepage .intro .themes9{font-size:18px}
+ .homepage #outline9{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:10px 15px;position:static;width:91%;height:auto;margin:8px auto 24px;padding:13px 12px;border:1px solid var(--line);border-radius:5px;overflow:visible}
+ .homepage #outline9 .outline-cap,.homepage #outline9 .more9{grid-column:1/-1}
+ .homepage #outline9 .outline-cap{margin:0 0 2px}
+ .homepage #outline9 .outline-cap span{order:-1;font-size:13px;font-weight:600;line-height:1.3;letter-spacing:.02em}
+ .homepage #outline9 .group9{margin:0}
+ .homepage #outline9 .main9{font-size:13px;overflow-wrap:anywhere}
+ .homepage #outline9 .sub9 a{padding:4px 5px;overflow-wrap:anywhere}
+ .homepage #outline9 .more9{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .homepage #outline9 .more9 a{text-align:left}
 }
 @media(max-width:680px){
  .signal9{grid-template-columns:1fr;gap:12px}
