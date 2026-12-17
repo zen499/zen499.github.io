@@ -1,0 +1,12 @@
+#assembly .ax-stage{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;outline-offset:1px}
+#assembly .ax-stage:active{cursor:grabbing}
+#assembly .ax-stage[hidden],#assembly #hero-img[hidden],.machine .ax-bar [hidden]{display:none!important}
+#assembly.ax-ready #hero-img{inset:0;transform:none;width:100%;height:100%;object-fit:contain}
+.machine .ax-bar{display:flex;align-items:center;gap:12px;margin-top:9px;min-height:34px;padding-top:7px;border-top:1px solid #88919b44;color:#495764;font:12px/1.3 Arial,sans-serif}
+.machine .ax-bar input{flex:1;min-width:50px;width:0;accent-color:#273c50;cursor:ew-resize;height:26px}
+.machine .ax-reset{margin-left:auto;border-bottom:1px solid #8d9daa;white-space:nowrap;line-height:1.7}
+.machine .ax-bar output{font:12px/1.4 Consolas,monospace;min-width:31px;text-align:right}
+.machine .ax-hint{white-space:nowrap}
+.machine .ax-reset:hover,.machine .ax-reset:focus-visible{color:#b64214}
+.machine #machine-name{letter-spacing:0}
+@media(max-width:480px){.machine .ax-bar{gap:8px;font-size:11px}.machine #machine-name{font-size:11px}.machine .ax-bar output{font-size:11px}.machine .ax-bar{margin-top:6px}}

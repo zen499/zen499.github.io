@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 118" fill="none">
+ <defs>
+ <pattern id="lines" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#e1e9ed"/><path d="M0 7 7 0" stroke="#8da4b2" stroke-width=".8"/></pattern>
+ <pattern id="other" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#eef1ed"/><path d="M0 0 7 7" stroke="#9ca99f" stroke-width=".8"/></pattern>
+ <marker id="arrow" markerWidth="6" markerHeight="5" refX="4.7" refY="2.5" orient="auto-start-reverse"><path d="M0 0 5 2.5 0 5Z" fill="#c54c16"/></marker>
+ </defs><path d="M26 24H72V52H97V94H26Z M168 24V52H143V94H214V24Z" fill="url(#lines)" stroke="#304552" stroke-width="1.6"/><path d="M72 24V52H97V94M168 24V52H143V94" stroke="#cc4c15" stroke-width="2.5"/><path d="M72 39H168" stroke="#c54c16" marker-end="url(#arrow)" marker-start="url(#arrow)" stroke-width="1.45"/><path d="M97 78H143" stroke="#c54c16" marker-end="url(#arrow)" marker-start="url(#arrow)" stroke-width="1.45"/><path d="M120 3V114" stroke="#405c70" stroke-width=".9" stroke-dasharray="10 3 2 3"/><path d="M120 10V108" stroke="#c54c16" stroke-width="1.9" marker-end="url(#arrow)"/></svg>

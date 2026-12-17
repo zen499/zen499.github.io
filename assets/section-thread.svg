@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 118" fill="none">
+ <defs>
+ <pattern id="lines" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#e1e9ed"/><path d="M0 7 7 0" stroke="#8da4b2" stroke-width=".8"/></pattern>
+ <pattern id="other" patternUnits="userSpaceOnUse" width="7" height="7"><rect width="7" height="7" fill="#eef1ed"/><path d="M0 0 7 7" stroke="#9ca99f" stroke-width=".8"/></pattern>
+ <marker id="arrow" markerWidth="6" markerHeight="5" refX="4.7" refY="2.5" orient="auto-start-reverse"><path d="M0 0 5 2.5 0 5Z" fill="#c54c16"/></marker>
+ </defs><path d="M26 30H92V56H26Z M148 30H214V56H148Z" fill="url(#lines)" stroke="#304552" stroke-width="1.6"/><path d="M92 30V56 M148 30V56" stroke="#cc4c15" stroke-width="2.5"/><path d="M26 56H101V101H26Z M139 56V101H214V56Z" stroke="#304552" stroke-width="1.6" fill="url(#other)"/>
+ <path d="M79 30V10H161V30H142V91L137 96H103L98 91V30Z" fill="#afbfca" stroke="#304552" stroke-width="1.6"/><path d="M79 30H161M91 10V30M149 10V30" stroke="#304552"/>
+ <path d="M98 58L142 63M98 65L142 70M98 72L142 77M98 79L142 84M98 86L142 91" stroke="#637f91" stroke-width="1.3"/>
+ <path d="M98 57V91M142 57V91" stroke="#c54c16" stroke-width="3"/>
+ <path d="M170 41H152M169 75H145" marker-end="url(#arrow)" stroke="#c54c16" stroke-width="1.65"/><path d="M120 3V114" stroke="#405c70" stroke-width=".9" stroke-dasharray="10 3 2 3"/></svg>

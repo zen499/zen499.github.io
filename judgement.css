@@ -1,0 +1,68 @@
+#decisions,#hole-logic,#review,#skill-cases{scroll-margin-top:14px}
+.decisions7,.proof7,.holes7,.skill7>div{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0}
+.decisions7 article,.proof7 article,.skill7 article{border:none;padding:0;background:transparent;display:flex;min-width:0;flex-direction:column;align-items:stretch;margin:0}
+.decisions7 article,.skill7 article{border-top:2px solid #c6cecf;padding:12px 4px 2px 0}
+.decisions7 b,.proof7 b,.holes7 b,.skill7 b,.explain7 b{display:block;font-weight:600;font-size:15px;line-height:1.48;overflow-wrap:anywhere}
+body .eng6 .decisions7 p,body .eng6 .proof7 p,body .eng6 .explain7 p,body #skills .skill7 article p{font-size:13px;line-height:1.75;color:#414f59;margin:6px 0 0;overflow-wrap:anywhere}
+.holes7{gap:10px;margin:15px 0 9px}
+.holes7 button{position:relative;background:#fff;color:var(--ink);padding:6px 9px 11px;border:1px solid var(--line);border-radius:6px;min-width:0;text-align:center;line-height:1.4}
+.holes7 img{display:block;width:100%;height:clamp(85px,8.1vw,116px);margin:0 auto 3px}
+.holes7 span{font-size:12px;color:#58676f}
+.holes7 [aria-pressed=true]{border-color:#c94b15;background:#fffbf7;box-shadow:inset 0 -2px #d44c16}
+.holes7 [aria-pressed=true] b{color:#b73d09}
+.holes7 button:hover,.proof7 button:hover{border-color:#c94b15}
+.explain7{display:grid;grid-template-columns:1.16fr 1fr;background:#eaf0f0;border-radius:6px;padding:16px 18px;gap:15px 25px;align-items:start}
+.explain7>div+div{border-left:1px solid #c5d2d2;padding-left:24px}
+.explain7 button,.explain7 a,.skill7 a{font-size:13px;line-height:1.55;margin:7px 0 0;padding:0;color:#24516a;font-weight:bold;display:inline-block;text-align:left;text-decoration:none}
+.explain7 button:after,.explain7 a:after,.skill7 a:after{content:'　↗';color:#af3e0a}
+.explain7 button:hover,.explain7 a:hover,.skill7 a:hover{color:#b73d09}
+.checks7{font-size:13px;line-height:1.65;color:#414f59;margin:14px 0 19px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:white}
+.checks7>div{display:grid;grid-template-columns:minmax(126px,15%) 1fr 1.08fr;align-items:baseline}
+.checks7>div+div{border-top:1px solid var(--line)}
+.checks7>div:first-child{background:#26323d;color:white}
+.checks7 b,.checks7 span{padding:8px 13px}
+.checks7>div+div b{color:#294d61}
+.checks7 span{border-left:1px solid var(--line);height:100%}
+.proof7 button{border-radius:5px;background:white;position:relative;padding:2px;display:block;width:100%;border:1px solid var(--line);margin-bottom:10px}
+.proof7 img{display:block;width:100%;height:clamp(103px,9.5vw,140px);object-fit:contain}
+.proof7 button span{position:absolute;bottom:5px;left:6px;color:#264762;font:600 11px Consolas,monospace;background:#fffffff2;padding:3px 5px;border-radius:3px}
+.proof7 code{font:600 13px/1.55 Consolas,monospace;margin-top:4px;color:#b4400e;overflow-wrap:anywhere}
+.skill7{margin-top:28px}
+.skill7>div{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 24px}
+.skill7 small{color:#b7410e;font:600 12px/1.5 Consolas,monospace;letter-spacing:.09em;margin-bottom:3px}
+.skill7 p{flex:1}
+@media(max-width:970px){
+ .decisions7,.proof7,.skill7>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .checks7>div{grid-template-columns:112px 1fr 1fr}
+ .checks7 b,.checks7 span{padding:7px 8px}
+}
+@media(max-width:720px){
+ .holes7{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .holes7 button{padding:5px 3px 8px}
+ .holes7 img{height:clamp(60px,18vw,87px)}
+ .explain7{grid-template-columns:1fr;padding:13px;gap:12px}
+ .explain7>div+div{border-left:none;border-top:1px solid #c5d2d2;padding:12px 0 0}
+ .checks7>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .checks7>div:first-child b:first-child{display:none}
+ .checks7>div+div b{grid-column:1/-1;background:#eaf0f0;padding:5px 9px}
+ .checks7>div+div span:nth-child(2){border-left:none}
+ .checks7 span{padding:7px 9px}
+ .decisions7 b,.proof7 b,.holes7 b,.skill7 b{font-size:14px}
+ .proof7 code{font-size:12px}
+ .skill7>div{gap:14px 16px}
+}
+@media(max-width:520px){
+ .skill7>div{grid-template-columns:1fr}
+ .skill7 article{display:grid;grid-template-columns:42px minmax(0,1fr);gap:0 8px;padding-top:10px}
+ .skill7 article p,.skill7 article a{grid-column:2}
+ .skill7 small{margin-top:2px}
+ .checks7,.checks7 b,.checks7 span{font-size:12px;overflow-wrap:anywhere}
+}
+
+#review .proof7 button[data-step-dwg]{padding:3px;display:block;position:relative;background:#e9eef1;border:1px solid #d8dfe3}
+#review .proof7 button[data-step-dwg]:hover{background:#dae5eb;border-color:#b9ced7}
+#review .proof7 button[data-step-dwg]:before,#hole-logic button[data-step-dwg]:after{content:none}
+#review .proof7 img{object-fit:contain;padding:0}
+#hole-logic .explain7 button[data-step-dwg]{background:transparent;color:#244e69;padding:0;border:none;margin-top:6px;min-height:26px;line-height:1.4}
+#hole-logic .explain7 button[data-step-dwg]:before{color:#b9400d}
+#hole-logic .explain7 button[data-step-dwg]:hover{color:#a73b10}

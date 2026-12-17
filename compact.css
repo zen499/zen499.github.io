@@ -1,0 +1,158 @@
+body.homepage .hero{padding-block:32px 24px}
+body.homepage .directions{display:none}
+.directory6{padding:14px 0 15px;gap:14px}
+.directory6 a div{height:clamp(68px,6vw,90px);margin-bottom:2px}
+.directory6 a:first-child img{object-position:50% 50%}
+.directory6 a span{font-size:12px}
+body .homechapter,body .chapter,body .archive,body .patents,body .profileblock{padding-block:42px}
+.homepage main>section>h2,.homepage .band h2{font-size:clamp(29px,2.75vw,42px);margin:9px 0 14px;line-height:1.28}
+.homepage h3,.homepage .homechapter h3,.homepage .homechapter .feature h3,#work #roller-demo h3,#work .job6>h3{font-size:clamp(21px,1.75vw,27px);margin:7px 0 10px;line-height:1.35}
+.homepage .homechapter p,.part p,.homepage .feature p{font-size:15px;line-height:1.76}
+.homepage .band{padding-block:32px}
+.homepage .stats{margin:15px 0;gap:12px}
+.homepage .stats>div{padding-block:12px}
+.homepage .stats strong{font-size:clamp(21px,2vw,32px)}
+.homepage .homechapter .frieze,.part .frieze{margin:15px 0;gap:14px}
+.homepage .homechapter .frieze .photo,.homepage #roller-demo .frieze .photo{max-height:194px}
+.homepage #rm .frieze.rmline .photo{height:148px}
+.homepage .homechapter .frieze .photo img,.homepage .homechapter .feature .photo img,.ramp6 .photo img{width:100%;height:100%;object-fit:contain}
+.homepage .homechapter .feature>.plate .photo{max-height:255px}
+.homepage .homechapter .feature{gap:4%;grid-template-columns:1fr 1fr;margin-block:18px}
+.homepage .homechapter .plate figcaption{font-size:13px;margin:6px 0 0}
+.homepage #robots #rov,.homepage #robots #vessel,.homepage #work #rm,.homepage #work .job6,.homepage #work .roller-demo{margin-top:27px;padding-top:24px}
+.homepage .compactfilm.hotlead,.homepage .compactfilm.poollead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:4%;margin:18px 0}
+.homepage .compactfilm .reel,.homepage .compactfilm .seatrial{min-width:0}
+#pool .reel video,#hotcell .reel video{max-height:300px;object-fit:contain;background:#192226}
+.reelcap,.fieldrun .reelcap{font-size:12px;margin:7px 0 0}
+.part .reel:not(.fieldrun){max-width:670px;margin:16px auto}
+.chapters button img{max-height:49px;object-fit:cover}
+.homepage .job6 .fieldrun,.part #cart-run{grid-template-columns:minmax(195px,.7fr) minmax(0,1.35fr);max-width:905px;gap:24px;margin:15px auto 21px;padding:0}
+.job6 .fieldrun .portrait-clip,.part #cart-run .portrait-clip{max-width:265px}
+.fieldrun .filmnote>p,.part .fieldrun .filmnote>p{margin:5px 0 10px;font-size:14px;line-height:1.65}
+#cart-run .fieldchapters button{min-height:40px;font-size:14px;padding:4px 10px 4px 0;grid-template-columns:28px 1fr auto 10px}
+.fieldchapters button img{height:34px;width:26px}
+.homepage .fnlinks{margin:14px 0 20px;padding:10px 0;gap:8px 20px}
+.podium6,.homepage .podium6{background:none;border:none;display:flex;flex-wrap:wrap;align-items:stretch;gap:10px;padding:0;margin:14px 0 18px}
+.podium6 figure{display:flex;gap:13px;padding:9px 12px;background:#edf2f1;flex:1 1 280px;max-width:580px;border:1px solid #d9e1df;border-radius:5px}
+.podium6 .photo,.homepage .podium6 .photo{flex-basis:88px;height:67px;width:88px;min-height:0}
+.podium6 figcaption,.homepage .podium6 figcaption{gap:1px;line-height:1.45}
+.podium6 strong{font-size:15px}.podium6 small{font-size:11px}.podium6 figcaption span{font-size:12px}
+.honor-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-block:18px}
+.honor-strip article{display:flex;flex-direction:column;align-items:flex-start;scroll-margin-top:15px;min-width:0}
+.honor-strip figure{width:100%;margin:0}.honor-strip .certificate .photo{display:block;width:100%;aspect-ratio:auto;height:133px;background:white;padding:7px}
+.honor-strip .certificate .photo img{width:100%;height:100%;max-height:100%;object-fit:contain}
+.honor-strip figcaption{display:grid;gap:2px;margin:9px 0 4px;color:var(--ink)}
+.honor-strip figcaption b{font-size:15px;line-height:1.45}
+.honor-strip figcaption small{color:#b34218;font:600 11px monospace}.honor-strip figcaption span{font-size:12px;line-height:1.55;color:var(--muted)}
+.honor-strip .readmore{font-size:12px;margin-top:auto;padding-top:6px}
+.honor-strip article:target button{border-color:var(--orange)}
+#awards .otherprizes{margin:12px 0 18px;padding-block:10px}
+.role6{margin:5px 0 16px!important}
+#roller-demo .pairhead{margin-bottom:6px!important}
+#roller-demo .twoclips{gap:20px}
+#roller-demo .clipcell video{max-height:285px}
+#roller-demo .clipcell p{font-size:14px;margin-top:8px}
+.clipcell h4{font-size:17px;margin-bottom:8px}
+.ramp6{grid-template-columns:1fr 1fr;gap:3%;margin:16px 0}
+.ramp6 .photo{max-height:257px}
+.facts6{margin:15px 0;padding:12px 0}
+.facts6 dt{font-size:clamp(19px,1.8vw,26px)}
+.facts6 dd{font-size:13px}
+.job6>p,.engineering-block>p{max-width:940px;margin:7px 0 17px}
+.engineering-block,.part .engineering-block{padding-top:20px;margin:24px 0}
+.replay6{display:grid;gap:20px;align-items:start;min-width:0}
+.homepage .replay6{grid-template-columns:minmax(0,1.58fr) minmax(0,1fr)}
+.replay6>div{min-width:0}
+.lab6 .chooser6{padding:5px;gap:1px}
+.lab6 .chooser6 button{font-size:13px;padding:7px 6px}
+.legend6{gap:7px 14px;font-size:12px;align-items:center;padding-bottom:8px}
+.legend6 b{order:9}
+.legend6 .trace-key:before{display:none}
+.simborder{padding:12px 13px 0}.lab6 canvas{height:290px}
+.runrow{padding:9px 0;gap:10px}
+.runrow .run,.runrow select,.runrow .restart,.livefacts button{font-size:13px;padding:6px 10px}.runrow .restart{font-size:18px}
+.livefacts{padding:9px 15px;gap:18px}
+.livefacts>div{display:flex;align-items:baseline;gap:7px}
+.livefacts strong{font-size:16px}
+.lab6 .simnotes p{font-size:13px;line-height:1.6;padding:9px 15px}
+.table6 summary{padding:8px 0 9px;font-size:14px}
+.table6 th,.table6 td{font-size:13px;padding:6px;line-height:1.5}
+.side6 .qualify,.engineering-block .qualify{font-size:13px;line-height:1.7;margin:11px 0 0}
+.part .replay6{gap:9px}
+.platform6 .deck-stage{min-height:305px}
+.platform6 .deck-panel{padding:15px 19px}
+.deckkeys>div{padding-block:7px}
+.deck-panel .deckmeta{margin-top:11px}
+body .workbench .model,body .workbench .sheet{height:clamp(230px,21vw,310px)}
+body #shelf{grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
+body #shelf button{padding:6px;font-size:13px}
+body #shelf img{height:78px;object-fit:contain}
+body #samples{gap:8px;margin:10px 0}
+body #samples img{height:78px;width:100%;object-fit:contain}
+body .foldview{height:270px}
+body #diff.pair-view{width:min(92vw,975px,calc((100dvh - 106px)*2.05));max-height:90dvh}
+body #diff.pair-view .wipe{height:min(46vw,calc(86dvh - 110px),445px)}
+body .benchhead{margin-bottom:10px}
+body .part{padding-block:32px}
+body .part .frieze:not(.strip) .photo{max-height:238px}
+body .part .frieze:not(.strip) .photo img{height:100%;width:100%;object-fit:contain}
+body #robomaster .frieze .rm-part .photo{max-height:165px}
+body .part .ramp-visual{max-width:640px;margin:18px auto}
+body .part .rm-big{max-width:540px;margin:18px auto}
+.homepage #archive .group{margin:18px 0;padding-block:16px}
+.homepage #archive .group>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px 24px}
+.homepage #archive .group article{display:block;border-top:1px solid var(--line);padding:11px 0;min-width:0}
+.homepage #archive .group p{font-size:14px;line-height:1.65;margin-top:4px}
+.homepage .skillrow{padding-block:14px}
+@media(max-width:1130px){
+.homepage .replay6{grid-template-columns:minmax(0,1.45fr) minmax(300px,1fr)}
+.table6 td,.table6 th{padding:5px;font-size:12px}.livefacts{gap:9px 15px}.livefacts button{margin-left:0}
+.homepage #archive .group>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:950px){
+.homepage .replay6{grid-template-columns:1fr;gap:12px}
+.honor-strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+.chooser6 button{font-size:12px}.table6 th,.table6 td{white-space:normal}
+}
+@media(max-width:790px){
+body.homepage .hero{padding:25px 0 17px}
+.homepage .compactfilm.hotlead,.homepage .compactfilm.poollead,.homepage .homechapter .feature,.ramp6{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+.homepage .homechapter .feature>div:first-child{order:0}
+.homepage .hero .intro p{margin-block:10px;line-height:1.7}
+.homepage .hero .intro h2{font-size:23px}
+body .homechapter,body .chapter,body .patents,body .archive,body .profileblock{padding-block:28px}
+.homepage .homechapter .frieze,.part .frieze{gap:10px}
+.homepage .homechapter .frieze .photo,.homepage #roller-demo .frieze .photo{height:136px}
+.homepage #rm .frieze.rmline .photo{height:112px}
+.homepage .homechapter .plate figcaption{font-size:12px}
+.homepage #work>.frieze[style="--n:3"],.homepage .job6 .frieze[style="--n:3"],#work #rm .frieze.rmline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.homepage #work .frieze[style="--n:3"] figure{grid-column:auto;grid-row:auto;min-width:0}
+.homepage #work .frieze[style="--n:3"] figure .photo{height:clamp(85px,23vw,137px);aspect-ratio:auto}
+.homepage .feature>.plate .photo{max-height:210px}
+.homepage .compactfilm #cart-run,.part #cart-run,.job6 #cart-run{display:flex;gap:12px;align-items:stretch}
+#cart-run .portrait-clip,.part #cart-run .portrait-clip{max-width:210px}
+.homepage #work .role6,.homepage #work .clipcell p{font-size:13px}
+.homepage #archive .group>div{grid-template-columns:1fr;gap:0}
+body .workbench .model{height:212px}
+body .workbench .sheet{height:auto;min-height:195px}
+body #shelf{grid-template-columns:repeat(3,minmax(0,1fr))}
+body #shelf button{font-size:12px;overflow-wrap:anywhere}
+body #shelf img,body #samples img{height:58px}
+body #diff.pair-view{width:95vw}
+body #diff.pair-view .wipe{height:min(62vw,calc(88dvh - 100px))}
+body .foldview{height:230px}
+.honor-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px}.honor-strip .certificate .photo{height:98px}
+.honor-strip figcaption b{font-size:14px}
+.chooser6 button{padding:7px 4px}
+.legend6{font-size:11px;gap:7px 11px}
+.simborder{padding:9px 7px 0}
+.lab6 canvas{height:234px}
+.runrow{gap:5px}.runrow output{font-size:11px}
+.runrow .run,.runrow select,.runrow .restart{padding:5px;font-size:12px}
+.livefacts{gap:8px 13px;padding-inline:9px}.livefacts>div{display:grid;gap:0}
+.livefacts button{padding:5px;font-size:11px}
+.table6 th,.table6 td{padding:5px 3px;font-size:12px}
+.platform6 .deck-stage{min-height:230px}
+.podium6 figure{flex:1 1 230px}
+.podium6 .photo,.homepage .podium6 .photo{flex-basis:76px;width:76px;height:56px}
+}

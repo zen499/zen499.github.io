@@ -1,0 +1,65 @@
+nav{gap:clamp(15px,1.7vw,30px)}
+.selflinks{display:flex;gap:16px;margin:-14px 0 24px;font-size:14px;flex-wrap:wrap}
+.selflinks a{color:#47545c;border-bottom:1px solid #b9c1c4}.selflinks a:hover{color:var(--orange)}
+.about{grid-template-columns:214px minmax(0,1fr)}.student{display:inline-block;margin:8px 0 0;color:#31586a;font-weight:600}
+.poollead{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);align-items:center;gap:5%;margin:46px 0 58px}
+.poollead h3{margin:12px 0 16px}.seatrial{min-width:0}.seatrial video{display:block}
+#pool .plate.still .photo{aspect-ratio:16/9}.still .photo img{object-fit:cover}.projectdoc{padding:40px 0;border-bottom:1px solid var(--line)}
+.projectdoc h3{margin-top:14px}.projectdoc>.doc{width:min(720px,100%)}.doc .photo{aspect-ratio:478/226}
+.plate.poster .photo{aspect-ratio:1.16}.plate.notice .photo{aspect-ratio:518/155}.notice figcaption{font-size:13px}.notice .photo:after{bottom:4px;right:4px}
+#rm{padding:12px 0 18px;margin:38px 0;border-block:1px solid var(--line)}#rm .feature{margin-bottom:30px}
+#robomaster .rm-big .photo,.feature .rm-big .photo{aspect-ratio:1.5}
+#robomaster .rm-part .photo{aspect-ratio:1}.rm-part .photo img{padding:7%}
+.profileblock{padding:65px 0;border-top:1px solid var(--line);scroll-margin-top:0}
+.profileblock h2{margin:12px 0 20px;font-size:clamp(32px,3.35vw,50px);letter-spacing:-.045em}
+.profileblock h3{font-size:clamp(22px,2.1vw,30px);margin:40px 0 10px}
+.profileblock>p,.outside p{max-width:49em}
+.degree{background:#1b2a30;color:#f6fafb;display:grid;grid-template-columns:1fr 1fr;padding:30px 38px;gap:6%;margin:30px 0 42px;border-radius:7px}
+.degree strong{font-size:clamp(20px,1.85vw,28px);display:block;line-height:1.45}
+.degree span{font-size:15px;color:#d3dee0;margin-top:8px;display:block}
+.degree>div+div{border-left:1px solid #49606a;padding-left:10%}
+.skillrows{margin-top:25px;border-block:1px solid var(--line)}.skillrow{display:grid;grid-template-columns:4% 24% minmax(0,1fr) 25px;align-items:baseline;gap:2%;padding:20px 0}
+.skillrow+.skillrow,.prizelist button+button,.otherprizes div+div{border-top:1px solid var(--line)}
+.skillid,.prizelist small{font:14px/1.5 Consolas,monospace;color:var(--orange)}
+.skillrow strong{font-size:20px}.skillrow b{font-size:16px;font-weight:600}.skillrow p{font-size:15px;margin-top:3px;line-height:1.6}.skillrow i{font:21px Arial;color:var(--orange)}
+.prizes{display:grid;grid-template-columns:1.06fr minmax(0,1fr);gap:5%;align-items:center;margin:32px 0 48px}
+.prizelist{border-block:1px solid var(--line)}
+.prizelist button{position:relative;width:100%;display:grid;grid-template-columns:90px minmax(0,1fr);gap:18px;align-items:center;text-align:left;padding:15px}
+.prizelist button[aria-pressed=true]{background:#ecf0f0;box-shadow:inset 3px 0 var(--orange)}
+.prizelist img{width:100%;height:72px;object-fit:contain;background:white;border:1px solid var(--line)}
+.prizelist b{display:block;font-size:19px;line-height:1.4;margin:1px 0 3px}
+.prizelist span span{font-size:13px;line-height:1.55;color:var(--muted);display:block}
+.prizelist small{font-size:12px}
+.proofview>div{border:1px solid var(--line);background:white;border-radius:7px;padding:20px}
+.proofview .plate{margin:0}.certificate .photo{border:0;border-radius:0;aspect-ratio:auto;height:clamp(305px,29vw,445px)}
+.certificate figcaption{font-size:15px;margin:14px 0 0;padding-top:13px;border-top:1px solid var(--line)}
+.proofview .readmore{margin-top:10px;font-size:14px}
+.otherprizes{margin-top:18px;border-block:1px solid var(--line)}
+.otherprizes div{display:grid;grid-template-columns:14% 1fr auto;align-items:baseline;gap:3%;padding:15px 0}
+.otherprizes small{font-size:14px;color:var(--muted)}.doclinks{display:flex;flex-wrap:wrap;gap:6px 37px}
+.doclinks .readmore{margin-top:10px}
+@media(max-width:1200px){html[lang=en] nav{font-size:13px;gap:14px}}
+@media(max-width:980px){.prizes{gap:3%}.prizelist button{grid-template-columns:72px 1fr;padding:12px;gap:12px}.prizelist b{font-size:17px}.skillrow strong{font-size:17px}}
+@media(max-width:790px){
+.about{grid-template-columns:108px minmax(0,1fr)}.about img{grid-row:1/4}.about .student{font-size:13px;margin:0}.about h2{align-self:center}.about .eyebrow{font-size:11px}.about>div{display:contents}
+.profileblock{padding:42px 0}.selflinks{font-size:13px;gap:14px;margin-top:-8px}
+.degree,.poollead,.prizes{display:flex;flex-direction:column;gap:20px;align-items:stretch}.degree{padding:22px 21px;gap:14px}
+.degree>div+div{border:0;border-top:1px solid #49606a;padding:13px 0 0}.degree span{margin-top:4px;font-size:14px}
+.skillrow{grid-template-columns:26px 1fr 20px;gap:7px 8px;padding:16px 0}.skillrow div{grid-column:2/4;grid-row:2}.skillrow i{grid-column:3;grid-row:1}.skillrow b{font-size:14px}.skillrow p{font-size:14px}
+.prizelist button{grid-template-columns:67px 1fr;padding:10px;gap:12px}.prizelist b{font-size:16px}.prizelist img{height:56px}.prizelist span span{font-size:12px}
+.proofview>div{padding:12px}.proofview .certificate .photo{height:min(76vw,310px)}.certificate figcaption{font-size:13px}
+.otherprizes div{display:grid;grid-template-columns:1fr auto;gap:4px}.otherprizes div span{grid-row:2;grid-column:1/-1}.otherprizes strong{font-size:15px}
+.patents .frieze:has(.notice){grid-template-columns:1fr}.patents .frieze .notice:last-child .photo{aspect-ratio:518/155}
+#robomaster .frieze{grid-template-columns:repeat(2,minmax(0,1fr))}#robomaster .frieze .rm-part .photo{aspect-ratio:1}
+#robomaster .frieze[style="--n:3"] figure:last-child{grid-column:auto}
+#pool .frieze{grid-template-columns:1fr}#pool .frieze .still .photo{aspect-ratio:16/9}.projectdoc .frieze{grid-template-columns:1fr}
+}
+
+
+.bpblock{margin-top:32px;border-top:1px solid var(--line);padding-top:24px}.bpblock h3{margin-top:12px}
+.bplink{display:flex;align-items:center;gap:12px;padding:14px 16px;margin-top:22px;background:#eef1f1;border:1px solid #d4dddf;border-radius:6px;font-size:14px;font-weight:600}.bplink:hover{border-color:var(--orange);background:white}.bplink b{color:#b23c13;letter-spacing:.04em;font:700 12px/1.1 Consolas,monospace;padding:6px;border:1px solid;border-radius:3px}.bplink i{font:20px Arial;color:var(--orange);margin-left:auto}.duo article{display:flex;flex-direction:column;align-items:flex-start}.duo article .readmore{margin-top:auto}.duo article p{margin-bottom:18px}.duo article .bplink{width:100%}.duo article .photo{flex:none}
+
+#robomaster .rm-preview .photo{aspect-ratio:1.24;background:#fff}
+#robomaster .rm-preview img{width:100%;height:100%;object-fit:contain;max-width:266px;max-height:266px;position:absolute;margin:auto}
+#robomaster .frieze:has(.rm-preview){grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:610px){#robomaster .frieze:has(.rm-preview){grid-template-columns:repeat(2,minmax(0,1fr))}#robomaster .frieze:has(.rm-preview) .rm-preview:nth-child(2){grid-column:1/-1;grid-row:2}#robomaster .frieze:has(.rm-preview) .rm-preview:nth-child(2) .photo{aspect-ratio:1.9}}
